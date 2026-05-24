@@ -1,0 +1,4 @@
+.env
+*.db
+images/
+__pycache__/
